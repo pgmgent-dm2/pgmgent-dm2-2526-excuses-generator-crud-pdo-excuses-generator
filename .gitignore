@@ -1,0 +1,11 @@
+.DS_Store
+.vscode
+vendor
+node_modules
+.env
+.env.local
+.env.*.local
+.idea
+*.log
+*.sql
+!excuses.sql
