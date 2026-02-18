@@ -3,10 +3,10 @@ declare(strict_types=1);
 
 return [
   'db' => [
-    'host' => '',
-    'name' => '',
-    'user' => '',
-    'pass' => '',      // pas aan
+    'host' => 'db',
+    'name' => 'db',
+    'user' => 'db',
+    'pass' => 'db',      // pas aan
     'charset' => 'utf8mb4',
   ]
 ];
