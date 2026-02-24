@@ -1,5 +1,8 @@
-<!-- @TODO: Foutmeldingen tonen als er iets misgaat -->
-
+<?php foreach($errors as $error) : ?>
+  <p style="color: red">
+    <?php echo $error; ?>
+  </p>
+<?php endforeach; ?>
 <form method="post">
   <?php /* 
   <div>
