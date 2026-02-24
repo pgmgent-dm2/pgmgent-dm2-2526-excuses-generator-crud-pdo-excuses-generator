@@ -1,0 +1,8 @@
+{
+    "name": "rogerthat/excusesgenerator",
+    "minimum-stability": "stable",
+    "require": {
+        "symfony/var-dumper": "^8.0",
+        "fakerphp/faker": "^1.24"
+    }
+}

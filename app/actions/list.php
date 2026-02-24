@@ -1,6 +1,11 @@
 <?php
 $pageTitle = "Excuse Generator";
 
+// use the factory to create a Faker\Generator instance
+$faker = Faker\Factory::create();
+// generate data by calling methods
+dump($faker->name());
+
 // @todo tssdoor: get all data from the excuses table
 $statement = $pdo->prepare("SELECT * FROM excuses");
 $statement->execute();

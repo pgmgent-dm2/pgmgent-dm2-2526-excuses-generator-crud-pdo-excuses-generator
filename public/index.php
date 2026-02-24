@@ -12,6 +12,9 @@ require __DIR__ . "/../app/db.php";
 // @todo: Include functions file
 require __DIR__ . "/../app/functions.php";
 
+// composer libraries gebruiken
+require __DIR__ . "/../vendor/autoload.php";
+
 // @todo: Initialize PDO database connection
 $pdo = db($config);
 

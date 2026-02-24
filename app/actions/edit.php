@@ -5,6 +5,7 @@ $errors = [];
 // haal de id uit de url query params
 $excuseId = $_GET['id'] ?? 0;
 
+dump($excuseId);
 
 if(!empty($_POST) && $excuseId) {
 
