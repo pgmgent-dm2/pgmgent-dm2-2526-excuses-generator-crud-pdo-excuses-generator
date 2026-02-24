@@ -7,25 +7,31 @@ if(!empty($_POST)) {
     $postData = $_POST; // array with keys & values from the form
 
     // data
-    $excuse = trim((string) $postData['text']);
+    $value = trim((string) $postData['text']);
     $credibility = (int) $postData['credibility'] ?? 5;
 
-    if($excuse === "") $errors[] = "Excuse is een verplicht veld";
+    if($value === "") $errors[] = "Excuse is een verplicht veld";
+    if(strlen($value) > 255) $errors[] = "Excuse mag max. 255 karakters zijn";
 
     // no errors means, add to db
     if(empty($errors)) {
         // sql query schrijven
-        $sql = "INSERT INTO excuses (value, credibility) VALUES (:excuse, :credibility)";
+        $sql = "INSERT INTO excuses (value, credibility) VALUES (:value, :credibility)";
         
         // prepare & exec
         $stmt = $pdo->prepare($sql);
         $stmt->execute([
-            ':excuse' => $excuse,
+            ':value' => $value,
             ':credibility' => $credibility
         ]);
     
         redirect("/");
     }
+
+    $excuse = [
+        'value' => $value,
+        'credibility' => $credibility
+    ];
 
     // errors, so stay on the form
 }
